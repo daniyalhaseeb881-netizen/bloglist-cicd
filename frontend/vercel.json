@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://bloglist-backend-ashy.vercel.app/api/$1"
+    }
+  ]
+}
